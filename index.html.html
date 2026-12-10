@@ -1,0 +1,1864 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Keila Petreca: cuidado auditivo humanizado em Arujá. Audiometria, aparelhos auditivos, diagnóstico e acompanhamento.">
+
+<title>Keila Petreca | Fonoaudiologia e Audiologia</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+/* ========================================
+   CORES E CONFIGURAÇÕES GERAIS
+======================================== */
+
+:root {
+    --ink: #233b4b;
+    --rose: #c96c83;
+    --gold: #b78b54;
+    --mint: #8dbbaa;
+    --cream: #fffaf7;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    max-width: 1160px;
+    margin: auto;
+    padding: 0 24px;
+}
+
+/* ========================================
+   CABEÇALHO E LOGOTIPO
+======================================== */
+
+.top {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #fffaf7ed;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #e9d9d0;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    min-height: 105px;
+}
+
+/* LOGOTIPO DO CABEÇALHO */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: #a77a48;
+    /*distancia do nome*/
+    margin-left: -70px;
+}
+
+/* ALTERE AQUI O TAMANHO DO SÍMBOLO */
+
+.brand img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    flex-shrink: 0;
+    /* DISTÂNCIA DA BORDA ESQUERDA */
+    margin-left: -70px;
+}
+
+.brand small {
+    display: block;
+    font: 9px 'DM Sans', sans-serif;
+    letter-spacing: 2px;
+    color: var(--ink);
+}
+
+.links {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    font-size: 14px;
+}
+
+/* ========================================
+   BOTÕES
+======================================== */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 23px;
+    border-radius: 50px;
+    background: var(--rose);
+    color: white;
+    font-weight: 700;
+    box-shadow: 0 8px 22px #c96c8330;
+    transition: .2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    background: #b95a73;
+}
+
+.btn.alt {
+    background: #fff;
+    border: 1px solid #d8b4a5;
+    color: var(--ink);
+    box-shadow: none;
+}
+
+.btn .fa-whatsapp,
+.float .fa-whatsapp {
+    font-size: 22px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.float .fa-whatsapp {
+    font-size: 25px;
+}
+
+/* ========================================
+   HERO - CAPA PRINCIPAL
+======================================== */
+
+.hero {
+    background: #ffe8dc url("assets/fundo-original.png") center center / 100% 100% no-repeat;
+    min-height: 740px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 18px 24px 32px;
+    overflow: hidden;
+}
+
+.hero-content {
+    margin: 0 auto;
+    text-align: center;
+    width: min(760px, 100%);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.hero-logo {
+    width: 220px;
+    height: 145px;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* ========================================
+   NOME DOURADO 3D - KEILA PETRECA
+======================================== */
+
+.hero-name-img {
+    width: 520px;         /* TAMANHO DA IMAGEM */
+    max-width: 100%;
+    height: auto;
+
+    object-fit: contain;
+    display: block;
+
+    /* CENTRALIZAÇÃO */
+    margin-left: auto;
+    margin-right: auto;
+
+    /* DISTÂNCIA DO SÍMBOLO SUPERIOR */
+    margin-top: 0px;
+
+    /* DISTÂNCIA DO CORAÇÃO INFERIOR */
+    margin-bottom: 5px;
+}
+
+.ornament {
+    color: #bd8951;
+    font-size: 22px;
+    margin: 2px 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+}
+
+h1 {
+    font-size: clamp(45px, 5.4vw, 75px);
+    line-height: 1.12;
+    margin: 18px 0;
+}
+
+h1 em {
+    color: var(--rose);
+    font-weight: 400;
+}
+
+.hero h1 {
+    font-size: clamp(39px, 4.2vw, 64px);
+    line-height: 1.06;
+    margin: 4px 0 8px;
+    color: #1c5269;
+}
+
+.hero h1 em {
+    color: #ce6b80;
+}
+
+h2 {
+    font-size: clamp(31px, 3.7vw, 47px);
+    margin: 10px 0 16px;
+}
+
+p {
+    line-height: 1.75;
+}
+
+.lead {
+    font-size: 18px;
+    max-width: 510px;
+}
+
+.hero .lead {
+    font-size: 18px;
+    line-height: 1.45;
+    margin: 5px auto 14px;
+    max-width: 700px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 6px 0 0;
+}
+
+/* ========================================
+   FAIXA DOS SERVIÇOS
+======================================== */
+
+.service-ribbon {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+    max-width: 1190px;
+    margin: 30px auto 0;
+    width: 100%;
+    background: #fff9f0dc;
+    border: 1px solid #dbad7c80;
+    border-radius: 26px;
+    padding: 18px 12px 15px;
+    align-items: start;
+}
+
+.service-ribbon a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    gap: 5px;
+    min-width: 0;
+    line-height: 1.35;
+    transition: transform .2s;
+}
+
+.service-ribbon a:hover {
+    transform: translateY(-4px);
+}
+
+.service-ribbon img {
+    width: 100%;
+    max-width: 146px;
+    height: 125px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+    border-radius: 12px;
+}
+
+.service-ribbon strong {
+    max-width: 180px;
+    color: #1b4960;
+}
+
+/* ========================================
+   SEÇÕES E CARDS
+======================================== */
+
+.section {
+    padding: 85px 0;
+}
+
+.center {
+    text-align: center;
+}
+
+.intro {
+    max-width: 670px;
+    margin: 0 auto 40px;
+}
+
+.eyebrow {
+    letter-spacing: 3px;
+    color: #ac8157;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #f9eae6;
+    padding: 30px;
+    border: 1px solid #f0e4df;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px #4d36400a;
+}
+
+.symbol {
+    background: transparent;
+    width: 100%;
+    height: auto;
+    display: grid;
+    place-items: center;
+}
+
+.card .symbol img {
+    width: 128px;
+    height: 128px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.card h3 {
+    font-size: 23px;
+    margin: 18px 0 8px;
+}
+
+.card p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* ========================================
+   SOBRE
+======================================== */
+
+.soft {
+    background: linear-gradient(120deg, #f9eae6, #f0f7f3);
+}
+
+.two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.visual {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+
+    /* FUNDO TRANSPARENTE */
+    background: transparent;
+
+    /* RETIRAR SOMBRA */
+    box-shadow: none;
+
+    /* BORDAS */
+    border-radius: 0;
+}
+
+.ticks {
+    padding-left: 20px;
+    line-height: 2.3;
+}
+
+.quote {
+    font-family: 'Playfair Display', serif;
+    color: #ae6c7d;
+    font-size: 27px;
+}
+
+
+
+
+/* ========================================
+   BOTÕES DA SEÇÃO SOBRE
+======================================== */
+
+.sobre-acoes {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.btn-conheca {
+    background: #ffffff;
+    color: #ad6177;
+    border: 1px solid #d8b4a5;
+    box-shadow: none;
+    gap: 10px;
+}
+
+.btn-conheca:hover {
+    background: #b95a73;
+    color: white;
+}
+
+.link-anatomia {
+    color: #ad6177;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.link-anatomia:hover {
+    text-decoration: underline;
+}
+
+/* ========================================
+   HISTÓRIA KEILA PETRECA
+======================================== */
+
+.secao-keila {
+    background: #fffaf7;
+    scroll-margin-top: 110px;
+}
+
+.perfil-keila {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.perfil-foto {
+    background: linear-gradient(
+        145deg,
+        #f9eae6,
+        #fff5ef
+    );
+    border-radius: 30px;
+    padding: 15px;
+    overflow: hidden;
+}
+
+.perfil-foto img {
+    display: block;
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 22px;
+}
+
+.perfil-conteudo h2 {
+    color: #233b4b;
+    margin-bottom: 4px;
+}
+
+.perfil-subtitulo {
+    color: #b78b54;
+    font-weight: 600;
+    margin-top: 0;
+}
+
+.perfil-conteudo h3 {
+    color: #233b4b;
+    font-size: 25px;
+    line-height: 1.4;
+}
+
+.perfil-conteudo p {
+    color: #56646b;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* ========================================
+   ANATOMIA DO OUVIDO
+======================================== */
+
+.anatomia-secao {
+    background: linear-gradient(
+        120deg,
+        #f9eae6,
+        #f0f7f3
+    );
+    scroll-margin-top: 110px;
+}
+
+.anatomia-conteudo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.anatomia-conteudo img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.anatomia-texto h3 {
+    color: #ad6177;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.anatomia-texto p {
+    color: #233b4b;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+
+    .perfil-keila,
+    .anatomia-conteudo {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .perfil-foto img {
+        height: auto;
+        max-height: 480px;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .perfil-conteudo h3 {
+        font-size: 22px;
+    }
+
+    .sobre-acoes {
+        align-items: stretch;
+    }
+
+    .btn-conheca {
+        text-align: center;
+    }
+}
+
+
+
+/* ========================================
+   BENEFÍCIOS - ÍCONES 3D
+======================================== */
+
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.benefit {
+    background: hsl(13, 61%, 96%);
+    padding: 24px;
+    border-radius: 18px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.benefit-icon {
+    width: 110px;
+    height: 110px;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    background: transparent;
+    transition: transform .25s ease;
+}
+
+.benefit:hover .benefit-icon {
+    transform: scale(1.05);
+}
+
+.benefit strong {
+    display: block;
+    margin: 0;
+    font-size: 18px;
+}
+
+.benefit p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* ========================================
+   CHAMADA PARA AÇÃO
+======================================== */
+
+.cta {
+    background: linear-gradient(110deg, #c8788f, #a9798c);
+    color: white;
+    border-radius: 28px;
+    padding: 54px 28px;
+    text-align: center;
+}
+
+.cta h2 {
+    color: white;
+}
+
+.cta .btn {
+    background: white;
+    color: #98546c;
+}
+
+/* ========================================
+   CONTATO E LOCALIZAÇÃO
+======================================== */
+
+
+/* ========================================
+   CONTATO E LOCALIZAÇÃO - NOVO DESIGN
+======================================== */
+
+#localizacao {
+    background: #fff8f5;
+}
+
+.contact-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 42px;
+}
+
+.contact-heading .eyebrow {
+    color: #b78b54;
+    letter-spacing: 3px;
+}
+
+.contact-heading h2 {
+    color: #233b4b;
+    margin: 12px 0;
+}
+
+.contact-heading p {
+    color: #766b6b;
+    font-size: 16px;
+    margin: 0;
+}
+
+.contact {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+.contact-box {
+    background: #ffffff;
+    border: 1px solid #eedbd4;
+    border-radius: 22px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 0;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.contact-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 35px #c96c8314;
+}
+
+/* ÍCONES SUPERIORES */
+
+.contact-icon {
+    width: 56px;
+    height: 56px;
+    background: #f9eae6;
+    color: #c96c83;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+/* TÍTULOS */
+
+.contact-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #233b4b;
+    margin: 0;
+}
+
+/* INFORMAÇÕES */
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.contact-info strong {
+    color: #233b4b;
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.contact-info a {
+    color: #ad6177;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color .2s ease;
+}
+
+.contact-info a:hover {
+    color: #c96c83;
+    text-decoration: underline;
+}
+
+.contact-info a i {
+    margin-right: 7px;
+    font-size: 14px;
+}
+
+.contact-divider {
+    height: 1px;
+    width: 100%;
+    background: #f0e4df;
+}
+
+/* INSTAGRAM */
+
+.contact-instagram {
+    margin-top: auto;
+    padding-top: 8px;
+}
+
+.contact-instagram a {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #ad6177;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.contact-instagram i {
+    font-size: 20px;
+}
+
+/* ENDEREÇO */
+
+.contact-address {
+    font-size: 15px;
+    color: #766b6b;
+    line-height: 1.9;
+    font-style: normal;
+}
+
+.contact-address strong {
+    display: block;
+    color: #233b4b;
+    margin-bottom: 4px;
+}
+
+/* AVISO DE AGENDAMENTO */
+
+.contact-schedule {
+    background: #fff8f5;
+    padding: 15px;
+    border-radius: 13px;
+}
+
+.contact-schedule strong {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 14px;
+    color: #233b4b;
+    font-weight: 600;
+}
+
+.contact-schedule i {
+    color: #b78b54;
+    font-size: 18px;
+}
+
+.contact-schedule small {
+    display: block;
+    color: #766b6b;
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+/* BOTÃO GOOGLE MAPS */
+
+.contact-map-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 14px 20px;
+    border: 1px solid #d8b4a5;
+    border-radius: 50px;
+    color: #ad6177;
+    background: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.contact-map-btn:hover {
+    background: #c96c83;
+    border-color: #c96c83;
+    color: white;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 800px) {
+    .contact {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .contact-heading h2 {
+        font-size: 32px;
+    }
+
+    .contact-heading p {
+        font-size: 14px;
+    }
+
+    .contact-box {
+        padding: 24px 20px;
+    }
+
+    .contact-box h3 {
+        font-size: 24px;
+    }
+}
+
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+.footer {
+    background: #253e4c;
+    color: #f6f0ea;
+    padding: 34px 0;
+    text-align: center;
+    font-size: 13px;
+}
+
+.float {
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    right: auto;
+    background: #2aab69;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    box-shadow: 0 8px 30px #0002;
+    font-weight: 700;
+    z-index: 20;
+}
+
+/* ========================================
+   RESPONSIVO - TABLET
+======================================== */
+
+@media (max-width: 800px) {
+
+    .links a:not(.btn) {
+        display: none;
+    }
+
+    .hero {
+        background-size: cover;
+        min-height: 760px;
+    }
+
+    .service-ribbon {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .service-ribbon img {
+        height: 108px;
+    }
+
+    .hero-logo {
+        height: 125px;
+        width: 175px;
+    }
+
+    .hero-name {
+        font-size: 39px;
+    }
+
+    .two,
+    .contact {
+        grid-template-columns: 1fr;
+    }
+
+    .cards,
+    .benefits {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* ========================================
+   RESPONSIVO - CELULAR
+======================================== */
+
+@media (max-width: 520px) {
+
+    .container {
+        padding: 0 18px;
+    }
+
+    .nav {
+        min-height: 78px;
+        gap: 8px;
+    }
+
+    .brand {
+        font-size: 17px;
+        gap: 6px;
+    }
+
+    /* LOGOTIPO NO CELULAR */
+    .brand img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .brand small {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .nav .btn {
+        padding: 11px 13px;
+        font-size: 12px;
+    }
+
+    .cards,
+    .benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 58px 0;
+    }
+
+    .hero {
+        padding: 22px 12px;
+        min-height: 850px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-name {
+        font-size: 36px;
+    }
+
+    .hero-prof {
+        font-size: 12px;
+    }
+
+    .hero .lead {
+        font-size: 15px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .service-ribbon {
+        gap: 10px 4px;
+    }
+
+    .service-ribbon img {
+        height: 85px;
+    }
+
+    .service-ribbon a {
+        font-size: 10px;
+    }
+
+    .benefit-icon {
+        width: 135px;
+        height: 135px;
+    }
+
+    .float {
+        font-size: 13px;
+        padding: 13px;
+    }
+
+}
+
+/* ========================================
+   APRESENTAÇÃO KEILA PETRECA
+======================================== */
+
+.secao-keila {
+    background: linear-gradient(
+        135deg,
+        #fffaf7 0%,
+        #f9eae6 55%,
+        #f0f7f3 100%
+    );
+    scroll-margin-top: 110px;
+}
+
+.keila-apresentacao {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.keila-apresentacao h2 {
+    color: #233b4b;
+    margin: 12px 0;
+}
+
+.keila-introducao {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    color: #56646b;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* IMAGEM DA KEILA */
+
+.keila-imagem-container {
+    max-width: 760px;
+    margin: 0 auto 35px;
+    padding: 10px;
+    background: #ffffff;
+    border: 1px solid #eedbd4;
+    border-radius: 26px;
+    box-shadow: 0 18px 45px #8b66701a;
+    overflow: hidden;
+}
+
+.keila-imagem {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 18px;
+}
+
+/* CELULAR */
+
+@media (max-width: 520px) {
+
+    .keila-imagem-container {
+        padding: 5px;
+        border-radius: 18px;
+    }
+
+    .keila-imagem {
+        border-radius: 13px;
+    }
+
+    .keila-introducao {
+        font-size: 14px;
+    }
+}
+
+
+
+
+/* HISTÓRIA COMPLETA E WHATSAPP FLUTUANTE */
+.keila-historia { max-width: 780px; margin: 0 auto 32px; text-align: left; }
+.keila-historia p { color: #56646b; font-size: 16px; line-height: 1.9; margin: 0 0 19px; }
+.secao-keila .perfil-subtitulo { margin: 0 auto 30px; font-size: 18px; }
+.float { display: flex; align-items: center; justify-content: center; width: 62px; height: 62px; padding: 0; border-radius: 50%; background: #25d366; color: white; right: 22px; bottom: 22px; box-shadow: 0 7px 24px #0003; transition: transform .2s, background .2s; }
+.float:hover { background: #1da851; transform: scale(1.08); }
+.float .fa-whatsapp { margin: 0; font-size: 34px; line-height: 1; }
+@media (max-width: 520px) { .keila-historia p { font-size: 15px; } .float { width: 56px; height: 56px; right: 15px; bottom: 15px; } .float .fa-whatsapp { font-size: 31px; } }
+
+</style>
+</head>
+
+<body>
+
+<!-- ========================================
+     CABEÇALHO
+======================================== -->
+
+<header class="top">
+    <div class="container nav">
+
+        <a href="#inicio" class="brand">
+            <img
+                src="assets/simbolo-original--.png"
+                alt="Símbolo original Keila Petreca"
+            >
+
+            <span>
+                Keila Petreca
+                <small>FONOAUDIÓLOGA</small>
+            </span>
+        </a>
+
+        <nav class="links">
+
+            <a href="#servicos">Serviços</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#localizacao">Localização</a>
+
+            <a
+                class="btn"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://wa.me/5511918705093?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+            >
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                Agendar avaliação
+            </a>
+
+        </nav>
+    </div>
+</header>
+
+<main>
+
+<!-- ========================================
+     CAPA PRINCIPAL
+======================================== -->
+
+<section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+        <img
+            class="hero-logo"
+            src="assets/simbolo-original.png"
+            alt="Logomarca original de Keila Petreca"
+        >
+
+<!-- NOME DOURADO 3D -->
+<img
+    class="hero-name-img"
+    src="assets/nome-keila.png"
+    alt="Keila Petreca - Fonoaudióloga, Audiologia, Otoneurologia e VPPB"
+>
+
+<!-- CORAÇÃO DECORATIVO -->
+<div class="ornament">──── ♡ ────</div>
+
+        <h1>
+            Cuidar da audição<br>
+            <em>é cuidar da vida!</em>
+        </h1>
+
+        <p class="lead">
+            Avaliação completa, tecnologia e acolhimento
+            para todas as idades.
+        </p>
+
+        <div class="hero-actions">
+
+            <a
+                class="btn"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://wa.me/5511918705093?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+            >
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                Agendar pelo WhatsApp
+            </a>
+
+            <a class="btn alt" href="#servicos">
+                Conhecer os serviços →
+            </a>
+
+        </div>
+    </div>
+
+    <!-- FAIXA DOS SERVIÇOS -->
+
+    <div class="service-ribbon">
+
+        <a href="#servicos">
+            <img src="assets/audiometria.png" alt="Ilustração de audiometria" loading="eager">
+            <strong>AUDIOMETRIA</strong>
+        </a>
+
+        <a href="#servicos">
+            <img src="assets/reposicionamento-vppb.png" alt="Ilustração de reposicionamento VPPB" loading="eager">
+            <strong>REPOSICIONAMENTO (VPPB)</strong>
+        </a>
+
+        <a href="#servicos">
+            <img src="assets/aparelhos-auditivos.png" alt="Ilustração de aparelhos auditivos" loading="eager">
+            <strong>APARELHOS AUDITIVOS</strong>
+        </a>
+
+        <a href="#servicos">
+            <img src="assets/diagnostico-completo.png" alt="Ilustração de diagnóstico completo" loading="eager">
+            <strong>DIAGNÓSTICO COMPLETO</strong>
+        </a>
+
+        <a href="#servicos">
+            <img src="assets/acompanhamento-humanizado.png" alt="Ilustração de acompanhamento humanizado" loading="eager">
+            <strong>ACOMPANHAMENTO HUMANIZADO</strong>
+        </a>
+
+        <a href="#servicos">
+            <img src="assets/todas-as-idades.png" alt="Ilustração de atendimento para todas as idades" loading="eager">
+            <strong>ATENDIMENTO PARA TODAS AS IDADES</strong>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ========================================
+     NOSSOS SERVIÇOS
+======================================== -->
+
+<section class="section" id="servicos">
+
+    <div class="container">
+
+        <div class="center intro">
+            <span class="eyebrow">Atendimento personalizado</span>
+
+            <h2>Nossos serviços</h2>
+
+            <p>
+                Cuidado especializado em cada etapa da sua saúde auditiva,
+                com atenção, orientação e acompanhamento.
+            </p>
+        </div>
+
+        <div class="cards">
+
+            <article class="card">
+                <div class="symbol">
+                    <img src="assets/audiometria.png" alt="" loading="lazy">
+                </div>
+                <h3>Audiometria</h3>
+                <p>Exame que avalia a capacidade de ouvir diferentes sons e identifica possíveis alterações ou perdas auditivas.</p>
+            </article>
+
+            <article class="card">
+                <div class="symbol">
+                    <img src="assets/reposicionamento-vppb.png" alt="" loading="lazy">
+                </div>
+                <h3>Reposicionamento (VPPB)</h3>
+                <p>Manobras específicas para reposicionar os cristais do ouvido interno, ajudando a aliviar a vertigem posicional.</p>
+            </article>
+
+            <article class="card">
+                <div class="symbol">
+                    <img src="assets/aparelhos-auditivos.png" alt="" loading="lazy">
+                </div>
+                <h3>Aparelhos auditivos</h3>
+                <p>Tecnologia personalizada para melhorar a audição, com adaptação e acompanhamento especializado.</p>
+            </article>
+
+            <article class="card">
+                <div class="symbol">
+                    <img src="assets/diagnostico-completo.png" alt="" loading="lazy">
+                </div>
+                <h3>Diagnóstico completo</h3>
+                <p>Avaliação especializada para identificar alterações auditivas e orientar o tratamento mais adequado.</p>
+            </article>
+
+            <article class="card">
+                <div class="symbol">
+                    <img src="assets/acompanhamento-humanizado.png" alt="" loading="lazy">
+                </div>
+                <h3>Acompanhamento humanizado</h3>
+                <p>Atendimento acolhedor e individualizado, com atenção, cuidado e orientação em cada etapa.</p>
+            </article>
+
+            <article class="card">
+                <div class="symbol">
+                    <img src="assets/todas-as-idades.png" alt="" loading="lazy">
+                </div>
+                <h3>Todas as idades</h3>
+                <p>Cuidado auditivo especializado e personalizado para crianças, adultos e idosos, em cada fase da vida.</p>
+            </article>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- ========================================
+     SOBRE KEILA PETRECA
+======================================== -->
+
+<section class="section soft" id="sobre">
+
+    <div class="container two">
+
+        <img
+    class="visual"
+    src="assets/anatomia-audicao.png"
+    alt="Ilustração anatômica do ouvido humano"
+>
+
+
+        <div>
+
+            <span class="eyebrow">Mais que exames, acolhimento</span>
+
+            <h2>Onde a ciência encontra o cuidado humano.</h2>
+
+            <p>
+                Keila Petreca oferece um cuidado que valoriza tanto
+                a precisão da avaliação quanto a experiência de cada paciente.
+            </p>
+
+            <ul class="ticks">
+                <li>Atendimento acolhedor e individualizado</li>
+                <li>Atenção à comunicação e à qualidade de vida</li>
+                <li>Tecnologia e acompanhamento contínuo</li>
+                <li>Orientação clara em cada etapa</li>
+            </ul>
+
+            <p class="quote">“Cada som faz a diferença.”</p>
+
+            <a
+                class="btn"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://wa.me/5511918705093?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento."
+            >
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                Converse com nossa equipe
+            </a>
+
+            
+<!-- BOTÃO CONHEÇA KEILA PETRECA -->
+<div class="sobre-acoes">
+
+    <a href="#conheca-keila" class="btn btn-conheca">
+        <i class="fa-regular fa-user"></i>
+        Conheça Keila Petreca
+        <i class="fa-solid fa-arrow-right"></i>
+    </a>
+
+    <a href="#anatomia-ouvido" class="link-anatomia">
+        Entenda como funciona a sua audição
+        <i class="fa-solid fa-arrow-right"></i>
+    </a>
+
+</div>
+
+
+        </div>
+    </div>
+
+</section>
+
+<!-- ========================================
+     POR QUE CUIDAR DA AUDIÇÃO?
+======================================== -->
+
+<section class="section">
+
+
+<!-- ========================================
+     CONHEÇA KEILA PETRECA
+======================================== -->
+
+
+<!-- ========================================
+     CONHEÇA KEILA PETRECA
+======================================== -->
+
+<section class="section secao-keila" id="conheca-keila">
+  <div class="container">
+    <div class="keila-apresentacao">
+      <span class="eyebrow">CONHEÇA A PROFISSIONAL</span>
+      <h2>Minha história na Fonoaudiologia</h2>
+      <p class="perfil-subtitulo">29 anos cuidando da audição e das pessoas</p>
+      <div class="keila-imagem-container">
+        <img src="assets/keila-apresentacao.png" alt="Apresentação da fonoaudióloga Keila Petreca" class="keila-imagem" loading="lazy">
+      </div>
+      
+<div class="keila-historia">
+
+  <p>Há 29 anos, escolhi a Fonoaudiologia como profissão. Ao longo dessa trajetória, descobri que cuidar da audição vai muito além de realizar exames, interpretar gráficos ou adaptar aparelhos auditivos. É cuidar de pessoas, de histórias, de vínculos e da capacidade de cada indivíduo de continuar participando do mundo ao seu redor.</p>
+
+  <p>Minha atuação é voltada à Audiologia, com experiência na realização de exames auditivos, avaliações otoneurológicas, diagnóstico e tratamento da VPPB (Vertigem Posicional Paroxística Benigna) e adaptação de aparelhos auditivos.</p>
+
+  <h3>Formação Acadêmica e Especializações</h3>
+
+  <p>Minha trajetória profissional começou com a graduação em Fonoaudiologia pela Universidade de Mogi das Cruzes (UMC). Desde então, busco constantemente ampliar meus conhecimentos e aperfeiçoar minha atuação, reunindo formação técnica, experiência clínica e atualização profissional.</p>
+
+  <ul class="keila-formacao">
+    <li>Graduação em Fonoaudiologia pela Universidade de Mogi das Cruzes (UMC).</li>
+    <li>Aprimoramento em Audiologia Clínica e Ocupacional pelo Instituto de Estudos Avançados da Audição (IEAA).</li>
+    <li>Curso teórico-prático em Otoneurologia pelo Hospital do Servidor Público Municipal e Estadual.</li>
+    <li>Curso teórico-prático em Reabilitação Vestibular pelo Hospital das Clínicas.</li>
+    <li>Curso teórico em Labirintopatia, na modalidade EAD.</li>
+    <li>Curso teórico em Aparelhos Auditivos, na modalidade EAD.</li>
+  </ul>
+
+  <p>Essa formação, aliada aos meus 29 anos de experiência, fortalece meu compromisso com uma atuação responsável, criteriosa e individualizada, sempre buscando oferecer aos pacientes um atendimento fundamentado no conhecimento científico e no cuidado humano.</p>
+
+  <h3>Uma trajetória dedicada ao cuidado com as pessoas</h3>
+
+  <p>Durante minha formação e trajetória profissional, tive o privilégio de ser treinada por profissionais que marcaram profundamente minha maneira de enxergar a Audiologia: a Dra. Vera Fuess e o Dr. Fernando Veiga. Com eles, aprendi algo que levo comigo até hoje: não podemos olhar apenas para o gráfico audiométrico. Precisamos enxergar o ser humano que está diante de nós.</p>
+
+  <p>Por trás de uma queixa auditiva, pode existir medo, insegurança, angústia e a preocupação de perder algo essencial: a comunicação com a família, as conversas com os amigos, a autonomia, as oportunidades de crescimento e o prazer de participar plenamente da vida.</p>
+
+  <p>Foi assim que aprendi a olhar para cada paciente com atenção, responsabilidade e sensibilidade. Cada pessoa que chega até mim traz uma história única, dúvidas legítimas e, muitas vezes, o desejo de encontrar respostas para algo que vem comprometendo sua qualidade de vida.</p>
+
+  <p>Meu compromisso é acolher essa história, investigar com rigor técnico, buscar o melhor diagnóstico possível e orientar cada paciente com segurança, clareza e precisão, respeitando suas necessidades e individualidades.</p>
+
+  <p>Na adaptação dos aparelhos auditivos, esse cuidado continua. Não se trata simplesmente de escolher um dispositivo, mas de compreender as dificuldades de cada pessoa e buscar soluções que façam sentido para sua rotina, seus relacionamentos e seus objetivos.</p>
+
+  <p>Depois de 29 anos de profissão, continuo acreditando que a técnica é indispensável, mas é o olhar humano que dá sentido ao nosso trabalho.</p>
+
+  <p>Porque ouvir melhor não significa apenas escutar sons. Significa compreender palavras, compartilhar emoções, fortalecer vínculos e continuar fazendo parte da vida.</p>
+
+  <p>Essa é a essência da minha história e o propósito que me move todos os dias: unir conhecimento, experiência e amor pela profissão para cuidar de cada paciente com a atenção e o respeito que ele merece.</p>
+
+</div>
+
+      <a class="btn" href="https://wa.me/5511918705093?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Agende seu atendimento
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ========================================
+     ANATOMIA DO OUVIDO
+======================================== -->
+
+<section class="section anatomia-secao" id="anatomia-ouvido">
+
+    <div class="container">
+
+        <div class="center intro">
+
+            <span class="eyebrow">
+                Conhecimento e saúde auditiva
+            </span>
+
+            <h2>
+                Como funciona a nossa audição?
+            </h2>
+
+            <p>
+                A audição é um processo que envolve
+                diferentes estruturas responsáveis
+                por captar e transmitir os sons.
+            </p>
+
+        </div>
+
+        <div class="anatomia-conteudo">
+
+            <img
+                src="assets/anatomia-audicao1.png"
+                alt="Anatomia do ouvido humano"
+                loading="lazy"
+            >
+
+            <div class="anatomia-texto">
+
+                <h3>Ouvido externo</h3>
+                <p>
+                    Capta os sons do ambiente e os
+                    conduz até o tímpano.
+                </p>
+
+                <h3>Ouvido médio</h3>
+                <p>
+                    Transmite as vibrações sonoras
+                    por meio dos pequenos ossículos.
+                </p>
+
+                <h3>Ouvido interno</h3>
+                <p>
+                    Transforma as vibrações em sinais
+                    nervosos que seguem até o cérebro.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <div class="container">
+
+        <div class="center intro">
+
+            <span class="eyebrow">Sua saúde auditiva importa</span>
+
+            <h2>Por que cuidar da audição?</h2>
+
+        </div>
+
+        <div class="benefits">
+
+            <div class="benefit">
+
+                <img
+                    class="benefit-icon"
+                    src="assets/comunicacao.png"
+                    alt="Comunicação"
+                    loading="lazy"
+                >
+
+                <strong>Comunicação</strong>
+
+                <p>Mais conexão com quem você ama.</p>
+
+            </div>
+
+            <div class="benefit">
+
+                <img
+                    class="benefit-icon"
+                    src="assets/bem-estar-cognitivo.png"
+                    alt="Bem-estar cognitivo"
+                    loading="lazy"
+                >
+
+                <strong>Bem-estar cognitivo</strong>
+
+                <p>
+                    A audição participa da nossa interação com o mundo.
+                </p>
+
+            </div>
+
+            <div class="benefit">
+
+                <img
+                    class="benefit-icon"
+                    src="assets/qualidade-de-vida.png"
+                    alt="Qualidade de vida"
+                    loading="lazy"
+                >
+
+                <strong>Qualidade de vida</strong>
+
+                <p>
+                    Mais confiança nas atividades cotidianas.
+                </p>
+
+            </div>
+
+            <div class="benefit">
+
+                <img
+                    class="benefit-icon"
+                    src="assets/em-todas-as-fases.png"
+                    alt="Em todas as fases"
+                    loading="lazy"
+                >
+
+                <strong>Em todas as fases</strong>
+
+                <p>
+                    Atenção auditiva ao longo da vida.
+                </p>
+
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- ========================================
+     CHAMADA PARA AGENDAMENTO
+======================================== -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="cta">
+
+            <span class="eyebrow" style="color:#fff0e6">
+                Estamos aqui para ouvir você
+            </span>
+
+            <h2>
+                O primeiro passo começa com uma conversa.
+            </h2>
+
+            <p>
+                Entre em contato e consulte os horários
+                disponíveis para sua avaliação.
+            </p>
+
+            <a
+                class="btn"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://wa.me/5511918705093?text=Ol%C3%A1%21%20Quais%20hor%C3%A1rios%20est%C3%A3o%20dispon%C3%ADveis%20para%20avalia%C3%A7%C3%A3o%3F"
+            >
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                Consultar horários pelo WhatsApp ↗
+            </a>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- ========================================
+     CONTATO E LOCALIZAÇÃO
+======================================== -->
+
+
+<!-- ========================================
+     CONTATO E LOCALIZAÇÃO - NOVO DESIGN
+======================================== -->
+
+<section class="section" id="localizacao">
+    <div class="container">
+
+        <!-- TÍTULO DA SEÇÃO -->
+        <div class="contact-heading">
+            <span class="eyebrow">
+                Estamos perto de você
+            </span>
+
+            <h2>Será um prazer receber você!</h2>
+
+            <p>
+                Entre em contato, esclareça suas dúvidas
+                ou agende seu atendimento.
+            </p>
+        </div>
+
+        <!-- CARTÕES -->
+        <div class="contact">
+
+            <!-- CARTÃO 1: CONTATOS -->
+            <div class="contact-box">
+
+                <div class="contact-icon">
+                    <i class="fa-regular fa-comments"></i>
+                </div>
+
+                <h3>Fale conosco</h3>
+
+                <!-- KEILA PETRECA -->
+                <div class="contact-info">
+                    <strong>Keila Petreca</strong>
+
+                    <a href="https://wa.me/5511918705093"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        (11) 91870-5093
+                    </a>
+
+                    <a href="tel:+5511945397240">
+                        <i class="fa-solid fa-phone"></i>
+                        (11) 94539-7240
+                    </a>
+                </div>
+
+                <div class="contact-divider"></div>
+
+                <!-- JM CONSULTÓRIOS -->
+                <div class="contact-info">
+                    <strong>JM Consultórios</strong>
+
+                    <a href="https://wa.me/5511999742186"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        (11) 99974-2186
+                    </a>
+
+                    <a href="https://wa.me/5511940703043"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        (11) 94070-3043
+                    </a>
+                </div>
+
+                <!-- INSTAGRAM -->
+                <div class="contact-instagram">
+                    <a href="https://www.instagram.com/fga_keilapetreca/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fa-brands fa-instagram"></i>
+                        @fga_keilapetreca
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- CARTÃO 2: ENDEREÇO -->
+            <div class="contact-box">
+
+                <div class="contact-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <h3>Onde estamos</h3>
+
+                <address class="contact-address">
+                    <strong>Arujá – São Paulo</strong>
+
+                    Av. João Manoel, 600<br>
+                    Center Ville<br>
+                    Torre B • 9º andar • Sala 906
+                </address>
+
+                <!-- AGENDAMENTO -->
+                <div class="contact-schedule">
+
+                    <strong>
+                        <i class="fa-regular fa-calendar-check"></i>
+                        Atendimento com agendamento
+                    </strong>
+
+                    <small>
+                        Consulte os horários disponíveis.
+                    </small>
+
+                </div>
+
+                <!-- GOOGLE MAPS -->
+                <a class="contact-map-btn"
+                   href="https://www.google.com/maps/search/?api=1&amp;query=Keila+Petreca%2C+Av.+Jo%C3%A3o+Manoel%2C+600%2C+Aruj%C3%A1%2C+SP"
+
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Ver localização
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+</main>
+
+<!-- ========================================
+     RODAPÉ
+======================================== -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        © <span id="year"></span>
+        Keila Petreca • Fonoaudiologia e Audiologia
+
+        <br>
+
+        Cuidar da audição é cuidar da vida.
+
+    </div>
+
+</footer>
+
+<!-- WHATSAPP FLUTUANTE: ÍCONE REDONDO À DIREITA -->
+<a class="float" href="https://wa.me/5511918705093?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" aria-label="Agendar pelo WhatsApp" title="Agendar pelo WhatsApp">
+  <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+</a>
+
+<script>
+    document.getElementById('year').textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
