@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="pt-BR">
 <head>
@@ -76,6 +75,12 @@ a {
     min-height: 105px;
 }
 
+/* CABEÇALHO DE PONTA A PONTA (MAIS NO CANTO) */
+.top .nav {
+    max-width: 100%;
+    padding: 0 32px;
+}
+
 /* LOGOTIPO DO CABEÇALHO */
 
 .brand {
@@ -86,7 +91,7 @@ a {
     font-size: 23px;
     color: #a77a48;
     /*distancia do nome*/
-    margin-left: -70px;
+    margin-left: 0px;
 }
 
 /* ALTERE AQUI O TAMANHO DO SÍMBOLO */
@@ -97,7 +102,7 @@ a {
     object-fit: contain;
     flex-shrink: 0;
     /* DISTÂNCIA DA BORDA ESQUERDA */
-    margin-left: -70px;
+    margin-left: 0px;
 }
 
 .brand small {
@@ -166,6 +171,7 @@ a {
     justify-content: space-between;
     padding: 18px 24px 32px;
     overflow: hidden;
+    scroll-margin-top: 110px; /* <-- ADICIONE ESTA LINHA */
 }
 
 .hero-content {
@@ -975,33 +981,40 @@ p {
 @media (max-width: 520px) {
 
     .container {
-        padding: 0 18px;
+        padding: 0 14px;
+    }
+
+    .top .nav {
+        padding: 0 14px;
     }
 
     .nav {
-        min-height: 78px;
+        min-height: 74px;
         gap: 8px;
     }
 
     .brand {
-        font-size: 17px;
-        gap: 6px;
+        font-size: 16px;
+        gap: 8px;
+        margin-left: 0;
     }
 
     /* LOGOTIPO NO CELULAR */
     .brand img {
-        width: 60px;
-        height: 60px;
+        width: 48px;
+        height: 48px;
+        margin-left: 0;
     }
 
     .brand small {
-        font-size: 8px;
+        font-size: 7.5px;
         letter-spacing: 1px;
     }
 
     .nav .btn {
-        padding: 11px 13px;
-        font-size: 12px;
+        padding: 10px 12px;
+        font-size: 11px;
+        white-space: nowrap;
     }
 
     .cards,
