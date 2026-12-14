@@ -203,7 +203,7 @@ a {
     justify-content: space-between;
     padding: 18px 24px 32px;
     overflow: hidden;
-    scroll-margin-top: 110px; /* <-- ADICIONE ESTA LINHA */
+    scroll-margin-top: 110px;
 }
 
 .hero-content {
@@ -462,9 +462,6 @@ p {
     font-size: 27px;
 }
 
-
-
-
 /* ========================================
    BOTÕES DA SEÇÃO SOBRE
 ======================================== */
@@ -630,8 +627,6 @@ p {
     }
 }
 
-
-
 /* ========================================
    BENEFÍCIOS - ÍCONES 3D
 ======================================== */
@@ -702,11 +697,6 @@ p {
     background: white;
     color: #98546c;
 }
-
-/* ========================================
-   CONTATO E LOCALIZAÇÃO
-======================================== */
-
 
 /* ========================================
    CONTATO E LOCALIZAÇÃO - NOVO DESIGN
@@ -937,17 +927,62 @@ p {
     }
 }
 
-
 /* ========================================
-   RODAPÉ
+   RODAPÉ E ASSINATURA MAVIOLE
 ======================================== */
 
 .footer {
     background: #253e4c;
     color: #f6f0ea;
     padding: 34px 0;
-    text-align: center;
+}
+
+.footer-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    text-align: left;
+}
+
+.footer-copyright {
     font-size: 13px;
+    line-height: 1.6;
+}
+
+.footer-credit a {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    color: #f6f0ea8c;
+    font-size: 11px;
+    letter-spacing: 0.3px;
+    transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.footer-credit a:hover {
+    transform: translateY(-2px);
+    color: #ffffff;
+}
+
+.footer-credit .mv-logo {
+    display: block;
+    height: 36px;
+    width: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+    .footer-layout {
+        flex-direction: column;
+        text-align: center;
+        gap: 18px;
+    }
+
+    .footer-credit a {
+        align-items: center;
+    }
 }
 
 .float {
@@ -1187,12 +1222,83 @@ p {
     }
 }
 
+/* CARTÕES DE FORMAÇÃO E REGISTRO PROFISSIONAL */
 
+.keila-credenciais {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 780px;
+    margin: 0 auto 35px;
+    text-align: left;
+}
 
+.credencial-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 0;
+    padding: 21px 19px;
+    background: #ffffff;
+    border: 1px solid #eedbd4;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px #8b667014;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.credencial-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px #8b667022;
+}
+
+.credencial-icone {
+    flex: 0 0 52px;
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background: #f9eeeb;
+    color: #b78b54;
+    font-size: 23px;
+}
+
+.credencial-texto h3 {
+    color: #233b4b;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 0 0 6px;
+}
+
+.credencial-texto p {
+    color: #56646b;
+    font-size: 13px;
+    line-height: 1.55;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .keila-credenciais {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-bottom: 30px;
+    }
+
+    .credencial-card {
+        padding: 17px;
+    }
+}
 
 /* HISTÓRIA COMPLETA E WHATSAPP FLUTUANTE */
 .keila-historia { max-width: 780px; margin: 0 auto 32px; text-align: left; }
+.keila-historia h3 { color: #233b4b; font-size: 22px; margin: 28px 0 10px; }
 .keila-historia p { color: #56646b; font-size: 16px; line-height: 1.9; margin: 0 0 19px; }
+.keila-assinatura { margin-top: 26px; padding-top: 18px; border-top: 1px solid #eedbd4; color: #233b4b; }
+.keila-assinatura strong { display: block; font-size: 17px; }
+.keila-assinatura span { font-size: 14px; color: #b78b54; font-weight: 600; }
 .secao-keila .perfil-subtitulo { margin: 0 auto 30px; font-size: 18px; }
 .float { display: flex; align-items: center; justify-content: center; width: 62px; height: 62px; padding: 0; border-radius: 50%; background: #25d366; color: white; right: 22px; bottom: 22px; box-shadow: 0 7px 24px #0003; transition: transform .2s, background .2s; }
 .float:hover { background: #1da851; transform: scale(1.08); }
@@ -1419,11 +1525,10 @@ p {
     <div class="container two">
 
         <img
-    class="visual"
-    src="assets/anatomia-audicao.png"
-    alt="Ilustração anatômica do ouvido humano"
->
-
+            class="visual"
+            src="assets/anatomia-audicao.png"
+            alt="Ilustração anatômica do ouvido humano"
+        >
 
         <div>
 
@@ -1455,40 +1560,26 @@ p {
                 Converse com nossa equipe
             </a>
 
-            
-<!-- BOTÃO CONHEÇA KEILA PETRECA -->
-<div class="sobre-acoes">
+            <!-- BOTÃO CONHEÇA KEILA PETRECA -->
+            <div class="sobre-acoes">
 
-    <a href="#conheca-keila" class="btn btn-conheca">
-        <i class="fa-regular fa-user"></i>
-        Conheça Keila Petreca
-        <i class="fa-solid fa-arrow-right"></i>
-    </a>
+                <a href="#conheca-keila" class="btn btn-conheca">
+                    <i class="fa-regular fa-user"></i>
+                    Conheça Keila Petreca
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
 
-    <a href="#anatomia-ouvido" class="link-anatomia">
-        Entenda como funciona a sua audição
-        <i class="fa-solid fa-arrow-right"></i>
-    </a>
+                <a href="#anatomia-ouvido" class="link-anatomia">
+                    Entenda como funciona a sua audição
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
 
-</div>
-
+            </div>
 
         </div>
     </div>
 
 </section>
-
-<!-- ========================================
-     POR QUE CUIDAR DA AUDIÇÃO?
-======================================== -->
-
-<section class="section">
-
-
-<!-- ========================================
-     CONHEÇA KEILA PETRECA
-======================================== -->
-
 
 <!-- ========================================
      CONHEÇA KEILA PETRECA
@@ -1499,51 +1590,57 @@ p {
     <div class="keila-apresentacao">
       <span class="eyebrow">CONHEÇA A PROFISSIONAL</span>
       <h2>Minha história na Fonoaudiologia</h2>
-      <p class="perfil-subtitulo">29 anos cuidando da audição e das pessoas</p>
+      <p class="perfil-subtitulo">29 anos de dedicação à audição, à saúde e às pessoas</p>
       <div class="keila-imagem-container">
         <img src="assets/keila-apresentacao.png" alt="Apresentação da fonoaudióloga Keila Petreca" class="keila-imagem" loading="lazy">
       </div>
-      
-<div class="keila-historia">
 
-  <p>Há 29 anos, escolhi a Fonoaudiologia como profissão. Ao longo dessa trajetória, descobri que cuidar da audição vai muito além de realizar exames, interpretar gráficos ou adaptar aparelhos auditivos. É cuidar de pessoas, de histórias, de vínculos e da capacidade de cada indivíduo de continuar participando do mundo ao seu redor.</p>
+      <!-- FORMAÇÃO E REGISTRO PROFISSIONAL -->
+      <div class="keila-credenciais">
 
-  <p>Minha atuação é voltada à Audiologia, com experiência na realização de exames auditivos, avaliações otoneurológicas, diagnóstico e tratamento da VPPB (Vertigem Posicional Paroxística Benigna) e adaptação de aparelhos auditivos.</p>
+        <div class="credencial-card">
+          <div class="credencial-icone" aria-hidden="true">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="credencial-texto">
+            <h3>Formação e especializações</h3>
+            <p>UMC • IEAA • Otoneurologia • Reabilitação Vestibular</p>
+          </div>
+        </div>
 
-  <h3>Formação Acadêmica e Especializações</h3>
+        <div class="credencial-card">
+          <div class="credencial-icone" aria-hidden="true">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <div class="credencial-texto">
+            <h3>Profissional habilitada</h3>
+            <p>Fonoaudióloga • CRFa 9213 SP</p>
+          </div>
+        </div>
 
-  <p>Minha trajetória profissional começou com a graduação em Fonoaudiologia pela Universidade de Mogi das Cruzes (UMC). Desde então, busco constantemente ampliar meus conhecimentos e aperfeiçoar minha atuação, reunindo formação técnica, experiência clínica e atualização profissional.</p>
+      </div>
+      <!-- FIM DOS CARTÕES -->
 
-  <ul class="keila-formacao">
-    <li>Graduação em Fonoaudiologia pela Universidade de Mogi das Cruzes (UMC).</li>
-    <li>Aprimoramento em Audiologia Clínica e Ocupacional pelo Instituto de Estudos Avançados da Audição (IEAA).</li>
-    <li>Curso teórico-prático em Otoneurologia pelo Hospital do Servidor Público Municipal e Estadual.</li>
-    <li>Curso teórico-prático em Reabilitação Vestibular pelo Hospital das Clínicas.</li>
-    <li>Curso teórico em Labirintopatia, na modalidade EAD.</li>
-    <li>Curso teórico em Aparelhos Auditivos, na modalidade EAD.</li>
-  </ul>
+      <div class="keila-historia">
 
-  <p>Essa formação, aliada aos meus 29 anos de experiência, fortalece meu compromisso com uma atuação responsável, criteriosa e individualizada, sempre buscando oferecer aos pacientes um atendimento fundamentado no conhecimento científico e no cuidado humano.</p>
+        <p>Há 29 anos, escolhi a Fonoaudiologia com o propósito de ajudar pessoas a se reconectarem com os sons, com suas famílias e com a vida. Ao longo dessa trajetória na Audiologia — realizando exames auditivos, avaliações otoneurológicas, tratamento da VPPB e adaptação de aparelhos auditivos — confirmei que cuidar da audição vai muito além de interpretar gráficos.</p>
 
-  <h3>Uma trajetória dedicada ao cuidado com as pessoas</h3>
+        <h3>O olhar humano por trás da técnica</h3>
 
-  <p>Durante minha formação e trajetória profissional, tive o privilégio de ser treinada por profissionais que marcaram profundamente minha maneira de enxergar a Audiologia: a Dra. Vera Fuess e o Dr. Fernando Veiga. Com eles, aprendi algo que levo comigo até hoje: não podemos olhar apenas para o gráfico audiométrico. Precisamos enxergar o ser humano que está diante de nós.</p>
+        <p>Graduada pela Universidade de Mogi das Cruzes (UMC), com aprimoramento pelo IEAA e formações práticas em Otoneurologia (Hospital do Servidor Público) e Reabilitação Vestibular (Hospital das Clínicas), tive o privilégio de aprender com grandes referências como a <strong>Dra. Vera Fuess</strong> e o <strong>Dr. Fernando Veiga</strong>.</p>
 
-  <p>Por trás de uma queixa auditiva, pode existir medo, insegurança, angústia e a preocupação de perder algo essencial: a comunicação com a família, as conversas com os amigos, a autonomia, as oportunidades de crescimento e o prazer de participar plenamente da vida.</p>
+        <p>Com eles, consolidei a convicção que guia cada atendimento: por trás de uma queixa auditiva ou tontura, existem inseguranças reais e o receio de perder a autonomia e o prazer de conversar.</p>
 
-  <p>Foi assim que aprendi a olhar para cada paciente com atenção, responsabilidade e sensibilidade. Cada pessoa que chega até mim traz uma história única, dúvidas legítimas e, muitas vezes, o desejo de encontrar respostas para algo que vem comprometendo sua qualidade de vida.</p>
+        <h3>Meu compromisso com você</h3>
 
-  <p>Meu compromisso é acolher essa história, investigar com rigor técnico, buscar o melhor diagnóstico possível e orientar cada paciente com segurança, clareza e precisão, respeitando suas necessidades e individualidades.</p>
+        <p>Cada paciente traz uma rotina e uma história únicas. Por isso, meu trabalho começa pela escuta atenta e por um diagnóstico rigoroso. Quando há indicação de <strong>aparelhos auditivos</strong>, vou muito além de apenas escolher um dispositivo: seleciono a tecnologia ideal para o seu dia a dia e acompanho de perto cada etapa da adaptação, com ajustes personalizados e orientação contínua — para que ouvir melhor signifique viver com conforto, clareza e confiança.</p>
 
-  <p>Na adaptação dos aparelhos auditivos, esse cuidado continua. Não se trata simplesmente de escolher um dispositivo, mas de compreender as dificuldades de cada pessoa e buscar soluções que façam sentido para sua rotina, seus relacionamentos e seus objetivos.</p>
+        <div class="keila-assinatura">
+          <strong>Keila Petreca</strong>
+          <span>Fonoaudióloga • CRFa 9213 SP</span>
+        </div>
 
-  <p>Depois de 29 anos de profissão, continuo acreditando que a técnica é indispensável, mas é o olhar humano que dá sentido ao nosso trabalho.</p>
-
-  <p>Porque ouvir melhor não significa apenas escutar sons. Significa compreender palavras, compartilhar emoções, fortalecer vínculos e continuar fazendo parte da vida.</p>
-
-  <p>Essa é a essência da minha história e o propósito que me move todos os dias: unir conhecimento, experiência e amor pela profissão para cuidar de cada paciente com a atenção e o respeito que ele merece.</p>
-
-</div>
+      </div>
 
       <a class="btn" href="https://wa.me/5511918705093?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener noreferrer">
         <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Agende seu atendimento
@@ -1551,7 +1648,6 @@ p {
     </div>
   </div>
 </section>
-
 
 <!-- ========================================
      ANATOMIA DO OUVIDO
@@ -1615,6 +1711,11 @@ p {
 
 </section>
 
+<!-- ========================================
+     POR QUE CUIDAR DA AUDIÇÃO?
+======================================== -->
+
+<section class="section">
 
     <div class="container">
 
@@ -1738,11 +1839,6 @@ p {
 </section>
 
 <!-- ========================================
-     CONTATO E LOCALIZAÇÃO
-======================================== -->
-
-
-<!-- ========================================
      CONTATO E LOCALIZAÇÃO - NOVO DESIGN
 ======================================== -->
 
@@ -1860,7 +1956,6 @@ p {
                 <!-- GOOGLE MAPS -->
                 <a class="contact-map-btn"
                    href="https://www.google.com/maps/search/?api=1&amp;query=Keila+Petreca%2C+Av.+Jo%C3%A3o+Manoel%2C+600%2C+Aruj%C3%A1%2C+SP"
-
                    target="_blank"
                    rel="noopener noreferrer">
 
@@ -1875,7 +1970,6 @@ p {
     </div>
 </section>
 
-
 </main>
 
 <!-- ========================================
@@ -1884,14 +1978,21 @@ p {
 
 <footer class="footer">
 
-    <div class="container">
+    <div class="container footer-layout">
 
-        © <span id="year"></span>
-        Keila Petreca • Fonoaudiologia e Audiologia
+        <div class="footer-copyright">
+            © <span id="year"></span>
+            Todos os direitos reservados a Keila Petreca
+            <br>
+            
+        </div>
 
-        <br>
-
-        Cuidar da audição é cuidar da vida.
+        <div class="footer-credit">
+            <a href="https://wa.me/5511945397240?text=Ol%C3%A1%20Maviole%21%20Vi%20o%20site%20da%20Keila%20Petreca%20e%20gostaria%20de%20saber%20mais%20sobre%20cria%C3%A7%C3%A3o%20de%20sites." target="_blank" rel="noopener noreferrer" title="Falar com Maviole no WhatsApp">
+                <img src="assets/logo-maviole.png" alt="Logo Maviole" class="mv-logo">
+                <span>Design &amp; Desenvolvimento por Maviole</span>
+            </a>
+        </div>
 
     </div>
 
